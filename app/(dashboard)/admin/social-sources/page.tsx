@@ -23,6 +23,7 @@ const adminLinks = [
   { href: '/admin/discounts-staging', label: 'Rabaty techniczne' },
   { href: '/admin/social-sources', label: 'Źródła social' },
   { href: '/admin/prices', label: 'Ceny' },
+  { href: '/admin/price-audit', label: '🔍 Audyt cen' },
   { href: '/admin/reviews', label: 'Opinie' },
   { href: '/admin/scrapers', label: 'Scrapery' },
 ]

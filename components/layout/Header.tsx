@@ -1,7 +1,7 @@
 'use client';
 
 import Link from "next/link";
-import { Building2, TrendingUp, LogOut, Menu, CreditCard, ClipboardList, Shield, Bot, MessageSquare, Users, Bell, Settings, FileBarChart2 } from "lucide-react";
+import { Building2, TrendingUp, LogOut, Menu, CreditCard, ClipboardList, Shield, Bot, MessageSquare, Users, Bell, Settings, FileBarChart2, SearchCheck } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import { useCountry } from "@/contexts/CountryContext";
 import { Button } from "@/components/ui/button";
@@ -162,6 +162,9 @@ export function Header() {
                       </button>
                       <button onClick={() => { router.push('/admin/prices'); setMenuOpen(false); }} className="flex items-center gap-2 w-full px-3 py-2 text-sm hover:bg-gray-50">
                         <CreditCard className="h-4 w-4" /> Import cen
+                      </button>
+                      <button onClick={() => { router.push('/admin/price-audit'); setMenuOpen(false); }} className="flex items-center gap-2 w-full px-3 py-2 text-sm hover:bg-gray-50">
+                        <SearchCheck className="h-4 w-4" /> Audyt cen
                       </button>
                       <button onClick={() => { router.push('/admin/reviews'); setMenuOpen(false); }} className="flex items-center gap-2 w-full px-3 py-2 text-sm hover:bg-gray-50">
                         <MessageSquare className="h-4 w-4" /> Import opinii

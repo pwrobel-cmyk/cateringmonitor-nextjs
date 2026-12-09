@@ -478,6 +478,11 @@ export default function AdminDiscountsPage() {
             Ceny
           </Button>
         </Link>
+        <Link href="/admin/price-audit">
+          <Button variant={pathname === '/admin/price-audit' ? 'default' : 'outline'} size="sm">
+            🔍 Audyt cen
+          </Button>
+        </Link>
         <Link href="/admin/reviews">
           <Button variant={pathname === '/admin/reviews' ? 'default' : 'outline'} size="sm">
             Opinie
